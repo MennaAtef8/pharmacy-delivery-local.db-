@@ -98,10 +98,10 @@ namespace PharmacyDeliverySystem.DataAccess
                 entity.Property(e => e.PdfUrl)
                     .HasMaxLength(255)
                     .HasColumnName("Pdf_Url");
-                entity.Property(e => e.Price).HasColumnType("decimal(20, 0)");
+                entity.Property(e => e.Price).HasConversion<double>();
                 entity.Property(e => e.Quantity).HasMaxLength(20);
                 entity.Property(e => e.Status).HasMaxLength(20);
-                entity.Property(e => e.TotalPrice).HasColumnType("decimal(18, 2)");
+                entity.Property(e => e.TotalPrice).HasConversion<double>();
 
                 entity.HasOne(d => d.Customer).WithMany(p => p.Orders)
                     .HasForeignKey(d => d.CustomerId)

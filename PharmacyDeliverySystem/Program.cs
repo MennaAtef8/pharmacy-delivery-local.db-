@@ -11,7 +11,7 @@ builder.Services.AddControllersWithViews();
 
 // DbContext
 builder.Services.AddDbContext<PharmacyDeliveryContext>(options =>
-    options.UseSqlServer(
+    options.UseSqlite(
         builder.Configuration.GetConnectionString("DefaultConnection"),
         b => b.MigrationsAssembly("PharmacyDeliverySystem.DataAccess")
     )
