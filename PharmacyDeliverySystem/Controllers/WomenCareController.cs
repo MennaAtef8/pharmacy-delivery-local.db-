@@ -23,7 +23,7 @@ namespace PharmacyDeliverySystem.Controllers
         public IActionResult Index()
         {
             var womenCareProducts = _productManager.GetAll()
-                                   .Where(p => p.DrugType == "women care")
+                                   .Where(p => p.DrugType == "WomenCare")
                                    .ToList();
 
             ViewBag.WomenCareProducts = womenCareProducts;

@@ -28,7 +28,7 @@ builder.Services.AddScoped<IRefundManager, RefundManager>();
 builder.Services.AddScoped<IChatManager, ChatManager>();
 builder.Services.AddScoped<IDeliveryRunManager, DeliveryRunManager>();
 builder.Services.AddScoped<IQrConfirmationManager, QrConfirmationManager>();
-builder.Services.AddScoped<IPharmacyManager, PharmacyManager>();   // كودك أنت
+builder.Services.AddScoped<IPharmacyManager, PharmacyManager>();   
 
 // ⭐ السطر الناقص من كود زميلك
 //builder.Services.AddSingleton<IRatingManager, RatingManager>();

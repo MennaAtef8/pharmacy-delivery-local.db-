@@ -14,10 +14,6 @@ namespace PharmacyDeliverySystem.Business.Managers
             _context = context;
         }
 
-        // ==============================
-        //            Chats
-        // ==============================
-
         public IEnumerable<Chat> GetAllChats()
         {
             return _context.Chats.ToList();
